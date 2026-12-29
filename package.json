@@ -1,0 +1,48 @@
+{
+  "name": "aiconnect-testbench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Runs AI Connect in the browser through what a shop does: a visitor who signs in, a question with five lookups, planted instructions, and 15 AI SDK setups.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.129",
+    "@ai-sdk/google": "^4.0.149",
+    "@ai-sdk/openai": "^4.0.145",
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@google/genai": "^3.12.0",
+    "@langchain/anthropic": "^1.6.12",
+    "@langchain/core": "^1.5.7",
+    "@langchain/openai": "^1.9.1",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@openai/agents": "^0.25.0",
+    "@tanstack/ai": "^1.16.0",
+    "@tanstack/ai-anthropic": "^1.4.2",
+    "@tanstack/ai-gemini": "^1.8.0",
+    "@tanstack/ai-openai": "^1.5.0",
+    "@tensorpass/aiconnect": "^0.1.30",
+    "@tensorpass/aiconnect-react": "^0.1.30",
+    "ai": "^7.1.22",
+    "aiconnect-changed": "file:vendor/aiconnect-0.1.30-with-both-changes.tgz",
+    "langchain": "^1.6.16",
+    "openai": "^7.82.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "happy-dom": "^21.0.4",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
