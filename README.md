@@ -64,6 +64,8 @@ npm run dev     # the page
 npm test        # the same checks, in Node.js
 ```
 
+`reproductions/run.sh` shows the sign in bug on AI Connect's own newest code, without this page, and then on the branch with the fix. It also shows a second bug: when a visitor's OpenRouter key has expired, their next question disappears with no message. It needs Node.js 26. The same script runs under Actions, "Reproduce the bugs".
+
 `npm test` also breaks the wallet on purpose, by losing a turn, a tool call, a tool result or the end of the JSON, and expects the right check to fail for every SDK. A table full of passes means nothing if the checks cannot fail.
 
 ## How it is put together
