@@ -1,17 +1,15 @@
 :root {
-  color-scheme: light dark;
-  --bg: light-dark(#ffffff, #0e1116);
-  --ink: light-dark(#111111, #f2f4f7);
-  --soft: light-dark(#5a5f66, #a9b1bc);
-  --line: light-dark(#d9dde2, #2c333d);
-  --red: light-dark(#d81e18, #ff6a62);
-  --blue: light-dark(#0a5cff, #6ea2ff);
-  --green: light-dark(#007a45, #3fce8b);
-  --bubble: light-dark(#eef0f3, #222933);
-  --field: light-dark(#ffcf33, #ffcf33);
+  color-scheme: light;
+  --bg: #ffffff;
+  --ink: #111111;
+  --soft: #5a5f66;
+  --line: #d9dde2;
+  --red: #d81e18;
+  --blue: #0a5cff;
+  --green: #007a45;
+  --bubble: #eef0f3;
+  --field: #ffcf33;
 }
-:root[data-theme='light'] { color-scheme: light; }
-:root[data-theme='dark'] { color-scheme: dark; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 Figtree, system-ui, sans-serif; overflow-x: clip; }
 /* Everything else stays inside the page's own part, so it never restyles AI Connect's window. */
 main {

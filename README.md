@@ -15,6 +15,8 @@ A guest asks the chat about a book, signs in without a page load, and orders.
 | AI Connect 0.1.30 | Yes, two copies are left. | This site's tools are not responding. Try again in a moment. |
 | With the change | Yes, two copies are left. | Ordered Piranesi for Alice. |
 
+![The same chat on AI Connect 0.1.30, where the order fails, and with the change, where it goes through](docs/sign-in.png)
+
 The chat keeps the session the shop's MCP server made for the guest. This server checks who sends each request and answers 403, as the Go MCP SDK does when the user of a session changes. The tools then fail until the page is loaded again. The change opens a new session when the site says the login changed. A server that keeps no session, or answers 404 here, never had this problem.
 
 ## 2. Five lookups run one after the other
